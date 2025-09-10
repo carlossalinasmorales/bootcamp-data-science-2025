@@ -1,0 +1,7 @@
+ID;Producto;Categoría;Precio;Stock;Proveedor
+201;Monitor;Electrónica;150.0;20;Proveedor A
+202;Teclado;Electrónica;NA;35;
+203;Mochila;Accesorios;60.0;;Proveedor B
+204;Silla;Muebles;;10;Proveedor C
+205;Audífonos;Electrónica;-;NA;NA
+206;Mouse;Electrónica;30.0;-;Proveedor D
